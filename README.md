@@ -1,3 +1,15 @@
+# Hooklens — retired
+
+Retired on December 7, 2026. This repository is retained as historical source and is no longer maintained.
+
+Current portfolio: [nabekh.com](https://nabekh.com/).
+
+Automatic Vercel deployments are disabled in `vercel.json`. The former GitHub Pages workflow is preserved at `archive/retired-github-pages-workflow.yml`, outside the active workflow directory.
+
+---
+
+## Original starter-template documentation
+
 ![tailwind-nextjs-banner](/public/static/images/twitter-card.png)
 
 # Tailwind Nextjs Starter Blog
